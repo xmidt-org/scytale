@@ -1,8 +1,11 @@
 # scytale
+
+> [!IMPORTANT]
+> **This repository has moved and is archived.** Development continues at
+> [https://github.com/rdkcentral/scytale](https://github.com/rdkcentral/scytale).
+> Please open issues and pull requests there.
 (pronounced "skit-uh-​lee")
 
-[![Build Status](https://github.com/xmidt-org/scytale/actions/workflows/ci.yml/badge.svg)](https://github.com/xmidt-org/scytale/actions/workflows/ci.yml)
-[![codecov.io](https://codecov.io/github/xmidt-org/scytale/coverage.svg?branch=main)](https://codecov.io/github/xmidt-org/scytale?branch=main)
 [![Apache V2 License](https://img.shields.io/badge/license-Apache%20V2-blue.svg)](https://github.com/xmidt-org/scytale/blob/main/LICENSE)
 [![GitHub Release](https://img.shields.io/github/release/xmidt-org/scytale.svg)](https://github.com/xmidt-org/scytale/releases)
 

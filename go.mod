@@ -1,3 +1,4 @@
+// Deprecated: use github.com/rdkcentral/scytale instead.
 module github.com/xmidt-org/scytale
 
 go 1.27.3
